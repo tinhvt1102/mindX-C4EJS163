@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background: #f53d2d;
+    color:#fff;
+    padding-bottom: 12px;
+}
+
+.headerTop{
+    padding: 5px 40px;
+    font-size: 13px;
+}
+
+.miniTitle{
+    line-height: 1.2;
+}
+
+.iconFb, .iconIg{
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+.headerMain {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    margin-top: 10px;
+    gap: 40px;
+}
+
+.shoppeTitle {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.searchBox {
+    flex: 1; 
+    display: flex;
+    align-items: center;
+}
+
+.searchBox input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 3px 0 0 3px;
+}
+
+.searchBox button {
+    padding: 10px 20px;
+    background: #f53d2d;
+    border: none;
+    color: white;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+}
+.cart {
+    font-size: 28px;
+    color: white;
+}
+
+.shoppeProducts {
+    padding: 5px 40px;
+    text-align: center;     
+    margin-top: 5px;
+}
+.shoppeProducts a {
+    color: #fff;
+    margin: 0 6px;
+    text-decoration: none;
+    font-size: 13px;
+    opacity: 0.9;
+}

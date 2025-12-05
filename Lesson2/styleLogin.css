@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+.loginTitle{
+    text-align: center;
+    margin-bottom: 24px;
+}
+.loginBox{
+    width: 340px;
+    text-align: left;
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.08) ;
+}
+.loginBox input{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.passwordRow{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.forgotPassword{
+    color: #007AFF;
+    text-decoration: none;
+}
+.buttonLogin{
+    width: 100%;
+    background-color: #0088FF;
+    color:  #FFFFFF;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font: Helvetica;
+    border-radius: 8px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+.signup{
+    width: 272px;
+    height: 16px;
+    margin-top: 24px;
+    text-align: center;
+    font-weight: 400;
+}
+.createAccount{
+    color: #007AFF;
+    text-decoration: none;
+}

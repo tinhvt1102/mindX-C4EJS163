@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.loginTitle{
+    width: 136px;
+    height: 60px;
+    top: 84px;
+    left: 932px;
+    font-weight: 700;
+    font-style: Bold;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+.loginName{
+    width: 245px;
+    height: 19px;
+    top: 163px;
+    left: 932px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #818181;
+}
